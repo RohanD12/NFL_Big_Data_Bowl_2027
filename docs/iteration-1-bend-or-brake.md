@@ -1,7 +1,7 @@
 # Iteration 1: Bend or Brake
 
 **Status:** Stopped after Step 2 and a viability check. The main hypothesis did not hold.
-**Branch:** `combine-analysis` · **Tag:** `iteration-1-bend-or-brake`
+**Branch:** `iteration-1/bend-or-brake` · **Tag:** `iteration-1-bend-or-brake`
 **Data:** NFL Big Data Bowl 2027 (Kaggle), 2023–2025 draft classes
 
 ## The idea
