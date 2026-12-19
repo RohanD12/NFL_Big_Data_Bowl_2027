@@ -1,0 +1,16 @@
+# Kaggle competition data (large; redistribution not allowed)
+data/
+*.zip
+
+# Secrets
+KGAT_*
+kaggle.json
+access_token
+.env
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.ipynb_checkpoints/
