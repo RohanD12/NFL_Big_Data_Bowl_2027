@@ -1,6 +1,8 @@
 # Kaggle competition data (large; redistribution not allowed)
 data/
 *.zip
+outputs/*.csv
+outputs/cache/
 
 # Secrets
 KGAT_*
